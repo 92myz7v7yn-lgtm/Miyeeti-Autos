@@ -1,0 +1,129 @@
+.section-title{
+    display: flex;
+    align-items: baseline;
+}
+.section-title span{
+display: block;
+width: 10px;
+height: 0.2px;
+background-color:red;
+}
+body{ background-image: url(BNWN6075.PNG);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:100% 100%;
+}
+#box1{
+    top: 15px;
+    left: 30px;
+    z-index: 10;
+}
+#box1 img{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+button{
+    background-color: red;
+    color: beige;
+    padding: 17px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+;
+}
+.section-titles{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section-titles span{
+display: block;
+width: 100px;
+height: 2px;
+background-color:silver;
+}
+.featured-vehicles{
+    display: grid;
+    grid-template-columns:repeat(3,3fr);
+    gap: 25px;
+    padding: 50px;
+    
+}
+.car-card{
+    width: 380px;
+    background-color:#111111;
+    border-radius: 35px;
+    overflow: hidden;
+    color: aliceblue;
+    border: 1px solid#222222;
+    transition: transform 0.3s ease ;
+    
+}
+.car-card:hover{
+    transform:translate(-8px) ;
+}
+@media(max-width: 900px){
+    .featured-vehicles{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media(max-width:600px){
+    .featured-vehicles{
+        grid-template-columns:repeat(3,1fr);
+        padding: 20px;
+    }
+}
+.car-image{
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+}
+.car-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.car-info{
+    padding: 25px;
+}
+.car-info h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+.car-specs{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+    color: #cccccc;
+    flex-wrap: wrap;
+}
+#brands{
+border: #222222;
+display: inline flex;
+align-items: center;
+gap: 12px;
+padding: 6px 14px;
+background: #ffffff;
+max-width: 100%;
+border-radius: 999px;
+
+}
+#brands img{
+height: 28px;
+width: auto;
+object-fit: contain;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px 20px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
