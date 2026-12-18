@@ -11,7 +11,11 @@ background-color:red;
 body{ background-image: url(BNWN6075.PNG);
     background-position: center;
     background-repeat: no-repeat;
-    background-size:100% 100%;
+    background-size:cover;
+    background-color: #090b12;
+    min-height: 100svh;
+    max-width: 100%;
+    overflow-x: clip;
 }
 #box1{
     top: 15px;
